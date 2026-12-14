@@ -1,0 +1,17 @@
+*.class
+*.jar
+*.log
+*.properties
+*.key
+.env*
+.idea/
+.vscode/
+.DS_Store
+out/
+libs/
+runtime/
+target/
+target_java/
+resources/
+config/
+build/
